@@ -45,14 +45,14 @@ Tienda en línea con pedidos desde el celular, pago por Nequi o efectivo, fecha 
 🔒 Repositorio privado · <a href="https://github.com/JanierHub/nexus-primer-juego">📁 Código</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/godrank"><img src="assets/godrank.svg" alt="Godrank"></a>
+<a href="https://github.com/JanierHub/godrank"><img src="assets/godrank.svg" alt="GODRANK: dos héroes y un villano bajo la lluvia"></a>
 <b>Godrank</b> · Distrito Cero: juego en tercera persona de héroes y villanos con mundo abierto, eventos masivos y combate con parry.<br>
 🔒 Repositorio privado · <a href="https://github.com/JanierHub/godrank">📁 Código</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/nexus-ia"><img src="assets/nexus-ia.svg" alt="Nexus IA"></a>
+<a href="https://github.com/JanierHub/nexus-ia"><img src="assets/nexus-ia.svg" alt="Nexus IA: asistente que crea páginas web, diapositivas, música y código"></a>
 <b>Nexus IA</b> · Mi propio asistente de IA: genera documentos, diapositivas, páginas web y código, con voz y avatar 3D.<br>
 🔒 Repositorio privado · <a href="https://github.com/JanierHub/nexus-ia">📁 Código</a>
 </td>
