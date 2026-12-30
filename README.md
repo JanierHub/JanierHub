@@ -27,6 +27,27 @@ Soy **Janier Farid Quiñones**, estudiante de **Ingeniería de Sistemas** (8.º 
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<img src="assets/godrank/portada.jpg" alt="GODRANK: una calle de la ciudad de Véspera bajo la lluvia" width="100%">
+<h3>🎮 GODRANK</h3>
+Videojuego de superhéroes en tercera persona y mundo abierto, con vuelo, combate, historia propia y eventos con un gigante. <b>En desarrollo</b> con <b>Unreal Engine 5.9 y C++</b>.<br>
+<sub>Proyecto individual · Código en repositorio privado · Portada: vista previa</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/godrank/bosque.jpg" alt="El héroe frente al portal del Bosque del Nexo" width="100%"><br><sub>Bosque del Nexo · captura en Unreal</sub></td>
+<td width="50%" valign="top"><img src="assets/godrank/cumbres.jpg" alt="El héroe frente a la fortaleza de las Cumbres Heladas" width="100%"><br><sub>Cumbres Heladas · captura en Unreal</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/godrank/coloso.jpg" alt="El Coloso al fondo de la calle de un pueblo" width="100%"><br><sub>El Coloso llega a un pueblo · vista previa</sub></td>
+<td width="50%" valign="top"><img src="assets/godrank/mapa.jpg" alt="Mapa del mundo con ocho ciudades" width="100%"><br><sub>Mapa del mundo · vista previa</sub></td>
+</tr>
+</table>
+
+### Más proyectos
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/JanierHub/nomina-facil"><img src="assets/nomina-facil.svg" alt="Nómina Fácil"></a>
 <b>Nómina Fácil</b> · Calculadoras laborales para Colombia (liquidación, prima, cesantías, vacaciones y horas extra).<br>
