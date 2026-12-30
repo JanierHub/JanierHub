@@ -52,36 +52,36 @@ Soy **Janier Farid Quiñones**, estudiante de **Ingeniería de Sistemas** (8.º 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/nomina-facil"><img src="assets/nomina-facil.svg" alt="Nómina Fácil"></a>
+<a href="https://github.com/JanierHub/nomina-facil"><img src="assets/tarjeta-nomina-facil.svg" alt="Nómina Fácil: resultado de una liquidación laboral"></a>
 <b>Nómina Fácil</b> · Calculadoras laborales para Colombia (liquidación, prima, cesantías, vacaciones y horas extra).<br>
 <a href="https://nomina-facil-psi.vercel.app">🌐 Ver sitio</a> · <a href="https://github.com/JanierHub/nomina-facil">📁 Código</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/horizonte-simulador"><img src="assets/horizonte.svg" alt="Horizonte"></a>
+<a href="https://github.com/JanierHub/horizonte-simulador"><img src="assets/tarjeta-horizonte.svg" alt="Horizonte: gráfico con la proyección del ahorro"></a>
 <b>Horizonte</b> · Simulador de ahorro voluntario, metas y cesantías, con motor de cálculo probado (21 pruebas).<br>
 <a href="https://janierhub.github.io/horizonte-simulador/">🌐 Ver demo</a> · <a href="https://github.com/JanierHub/horizonte-simulador">📁 Código</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/JanierHub.github.io"><img src="assets/jf-herramientas.svg" alt="JF Herramientas"></a>
+<a href="https://github.com/JanierHub/JanierHub.github.io"><img src="assets/tarjeta-jf-herramientas.svg" alt="JF Herramientas: calculadora de notas y cuenta de cobro"></a>
 <b>JF Herramientas</b> · Calculadora de notas y generador de cuenta de cobro.<br>
 <a href="https://janierhub.github.io">🌐 Ver sitio</a> · <a href="https://github.com/JanierHub/JanierHub.github.io">📁 Código</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/kon-privacidad-frontend"><img src="assets/kon-privacidad.svg" alt="Kon-Privacidad"></a>
+<a href="https://github.com/JanierHub/kon-privacidad-frontend"><img src="assets/tarjeta-kon-privacidad.svg" alt="Kon-Privacidad: pantallas de publicaciones y horario en el celular"></a>
 <b>Kon-Privacidad</b> · App móvil de red social privada para la comunidad Konrad Lorenz (React Native + Expo).<br>
 <a href="https://github.com/JanierHub/kon-privacidad-frontend">📁 Código</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/finanzas"><img src="assets/finanzas.svg" alt="Finanzas JF"></a>
+<a href="https://github.com/JanierHub/finanzas"><img src="assets/tarjeta-finanzas.svg" alt="Finanzas JF: simulador de crédito y calculadora de CDT"></a>
 <b>Finanzas JF</b> · Simulador de crédito, CDT y 4x1000.<br>
 <a href="https://janierhub.github.io/finanzas/">🌐 Ver sitio</a> · <a href="https://github.com/JanierHub/finanzas">📁 Código</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/juegos"><img src="assets/juegos.svg" alt="Juegos JF"></a>
+<a href="https://github.com/JanierHub/juegos"><img src="assets/tarjeta-juegos.svg" alt="Juegos JF: 2048, memoria y palabra del día"></a>
 <b>Juegos JF</b> · Palabra del día, 2048, trivia de Colombia y memoria en HTML5.<br>
 <a href="https://janierhub.github.io/juegos/">🌐 Jugar</a> · <a href="https://github.com/JanierHub/juegos">📁 Código</a>
 </td>
