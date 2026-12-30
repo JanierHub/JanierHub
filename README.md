@@ -25,18 +25,31 @@ Soy **Janier Farid Quiñones**, estudiante de **Ingeniería de Sistemas** (8.º 
 
 ## 📂 Proyectos destacados
 
-### 🎮 Nexus · Mi videojuego (proyecto principal)
-
-<p align="center">
-<a href="https://github.com/JanierHub/nexus-primer-juego"><img src="assets/nexus.svg" alt="Nexus - RPG de acción en Unity" width="100%"></a>
-</p>
-
-<b>Nexus</b> · RPG de acción en <b>Unity (C#, URP)</b> ambientado en un mundo donde la magia es código. Mundo abierto con aldeas vivas, clima y ciclo día/noche, historia por capítulos con cinemáticas, combate de acción y <b>3 héroes jugables</b> modelados con Meshy y animados con Mixamo: <b>Dan</b> (espada rúnica), <b>Ivy</b> (libro de hechizos) y <b>Kael</b> (garras). Incluye un fénix legendario que se gana respondiendo retos de programación.<br>
-🔒 Repositorio privado · en desarrollo activo
-
-### 🌐 Proyectos web
-
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/JanierHub/nexus-primer-juego"><img src="assets/nexus.svg" alt="Nexus"></a>
+<b>Nexus</b> · RPG de acción en Unity (C#, URP) en un mundo donde la magia es código: mundo abierto, historia por capítulos y 3 héroes jugables (Dan, Ivy y Kael).<br>
+🔒 Repositorio privado · <a href="https://github.com/JanierHub/nexus-primer-juego">📁 Código</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/JanierHub/godrank"><img src="assets/godrank.svg" alt="Godrank"></a>
+<b>Godrank</b> · Distrito Cero: juego en tercera persona de héroes y villanos con mundo abierto, eventos masivos y combate con parry.<br>
+🔒 Repositorio privado · <a href="https://github.com/JanierHub/godrank">📁 Código</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/JanierHub/nexus-ia"><img src="assets/nexus-ia.svg" alt="Nexus IA"></a>
+<b>Nexus IA</b> · Mi propio asistente de IA: genera documentos, diapositivas, páginas web y código, con voz y avatar 3D.<br>
+🔒 Repositorio privado · <a href="https://github.com/JanierHub/nexus-ia">📁 Código</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/JanierHub/coco"><img src="assets/coco.svg" alt="Tienda de Coco"></a>
+<b>Tienda de Coco</b> · Tienda en línea con panel de pedidos para el negocio familiar de cocadas y coco rallado.<br>
+🔒 Repositorio privado · <a href="https://github.com/JanierHub/coco">📁 Código</a>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/JanierHub/nomina-facil"><img src="assets/nomina-facil.svg" alt="Nómina Fácil"></a>
