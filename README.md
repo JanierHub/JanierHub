@@ -25,26 +25,16 @@ Soy **Janier Farid Quiñones**, estudiante de **Ingeniería de Sistemas** (8.º 
 
 ## 📂 Proyectos destacados
 
-<table>
-<tr>
-<td colspan="2" valign="top">
-<img src="assets/godrank/portada.jpg" alt="GODRANK: una calle de la ciudad de Véspera bajo la lluvia" width="100%">
-<h3>🎮 GODRANK</h3>
-Videojuego de superhéroes en tercera persona y mundo abierto, con vuelo, combate, historia propia y eventos con un gigante. <b>En desarrollo</b> con <b>Unreal Engine 5.9 y C++</b>.<br>
-<sub>Proyecto individual · Código en repositorio privado · Portada: vista previa</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="assets/godrank/bosque.jpg" alt="El héroe frente al portal del Bosque del Nexo" width="100%"><br><sub>Bosque del Nexo · captura en Unreal</sub></td>
-<td width="50%" valign="top"><img src="assets/godrank/cumbres.jpg" alt="El héroe frente a la fortaleza de las Cumbres Heladas" width="100%"><br><sub>Cumbres Heladas · captura en Unreal</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="assets/godrank/coloso.jpg" alt="El Coloso al fondo de la calle de un pueblo" width="100%"><br><sub>El Coloso llega a un pueblo · vista previa</sub></td>
-<td width="50%" valign="top"><img src="assets/godrank/mapa.jpg" alt="Mapa del mundo con ocho ciudades" width="100%"><br><sub>Mapa del mundo · vista previa</sub></td>
-</tr>
-</table>
+### 🎮 Nexus · Mi videojuego (proyecto principal)
 
-### Más proyectos
+<p align="center">
+<a href="https://github.com/JanierHub/nexus-primer-juego"><img src="assets/nexus.svg" alt="Nexus - RPG de acción en Unity" width="100%"></a>
+</p>
+
+<b>Nexus</b> · RPG de acción en <b>Unity (C#, URP)</b> ambientado en un mundo donde la magia es código. Mundo abierto con aldeas vivas, clima y ciclo día/noche, historia por capítulos con cinemáticas, combate de acción y <b>3 héroes jugables</b> modelados con Meshy y animados con Mixamo: <b>Dan</b> (espada rúnica), <b>Ivy</b> (libro de hechizos) y <b>Kael</b> (garras). Incluye un fénix legendario que se gana respondiendo retos de programación.<br>
+🔒 Repositorio privado · en desarrollo activo
+
+### 🌐 Proyectos web
 
 <table>
 <tr>
