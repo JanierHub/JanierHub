@@ -25,6 +25,18 @@ Soy **Janier Farid Quiñones**, estudiante de **Ingeniería de Sistemas** (8.º 
 
 ## 📂 Proyectos destacados
 
+### 🥥 Tienda de coco
+
+<a href="https://janierhub.github.io/coco/"><img src="https://janierhub.github.io/coco/img/portada.jpg" alt="Playa con palmeras y cocos, portada de la tienda" width="100%"></a>
+
+Tienda en línea con pedidos desde el celular, pago por Nequi o efectivo, fecha de entrega y panel para administrar todo.
+
+<p align="center"><img src="https://janierhub.github.io/coco/img/captura-1.jpg" alt="Portada de la tienda en un celular" width="32%"> <img src="https://janierhub.github.io/coco/img/captura-2.jpg" alt="Productos de la tienda en un celular" width="32%"></p>
+
+**[Ver la tienda](https://janierhub.github.io/coco/)** · **[Ver el código](https://github.com/JanierHub/coco)**
+
+### Más proyectos
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -45,41 +57,36 @@ Soy **Janier Farid Quiñones**, estudiante de **Ingeniería de Sistemas** (8.º 
 🔒 Repositorio privado · <a href="https://github.com/JanierHub/nexus-ia">📁 Código</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/JanierHub/coco"><img src="assets/coco.svg" alt="Tienda de Coco"></a>
-<b>Tienda de Coco</b> · Tienda en línea con panel de pedidos para el negocio familiar de cocadas y coco rallado.<br>
-🔒 Repositorio privado · <a href="https://github.com/JanierHub/coco">📁 Código</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/JanierHub/nomina-facil"><img src="assets/nomina-facil.svg" alt="Nómina Fácil"></a>
 <b>Nómina Fácil</b> · Calculadoras laborales para Colombia (liquidación, prima, cesantías, vacaciones y horas extra).<br>
 <a href="https://nomina-facil-psi.vercel.app">🌐 Ver sitio</a> · <a href="https://github.com/JanierHub/nomina-facil">📁 Código</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/JanierHub/horizonte-simulador"><img src="assets/horizonte.svg" alt="Horizonte"></a>
 <b>Horizonte</b> · Simulador de ahorro voluntario, metas y cesantías, con motor de cálculo probado (21 pruebas).<br>
 <a href="https://janierhub.github.io/horizonte-simulador/">🌐 Ver demo</a> · <a href="https://github.com/JanierHub/horizonte-simulador">📁 Código</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/JanierHub/JanierHub.github.io"><img src="assets/jf-herramientas.svg" alt="JF Herramientas"></a>
 <b>JF Herramientas</b> · Calculadora de notas y generador de cuenta de cobro.<br>
 <a href="https://janierhub.github.io">🌐 Ver sitio</a> · <a href="https://github.com/JanierHub/JanierHub.github.io">📁 Código</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/JanierHub/kon-privacidad-frontend"><img src="assets/kon-privacidad.svg" alt="Kon-Privacidad"></a>
 <b>Kon-Privacidad</b> · App móvil de red social privada para la comunidad Konrad Lorenz (React Native + Expo).<br>
 <a href="https://github.com/JanierHub/kon-privacidad-frontend">📁 Código</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/JanierHub/finanzas"><img src="assets/finanzas.svg" alt="Finanzas JF"></a>
 <b>Finanzas JF</b> · Simulador de crédito, CDT y 4x1000.<br>
 <a href="https://janierhub.github.io/finanzas/">🌐 Ver sitio</a> · <a href="https://github.com/JanierHub/finanzas">📁 Código</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/JanierHub/juegos"><img src="assets/juegos.svg" alt="Juegos JF"></a>
 <b>Juegos JF</b> · Palabra del día, 2048, trivia de Colombia y memoria en HTML5.<br>
